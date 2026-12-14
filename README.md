@@ -4,20 +4,22 @@
 
 ## 日本語
 
-GitRaccordは、画面のどこを、どう変えて、何を残すかをAIに伝えるWindows向けツールです。
+GitRaccordは、画面のどこを変え、どこを残すかをAIに伝えるWindows向けツールです。
 
-- スクリーンショットや画像に番号を付け、箇所ごとに指示を書けます。
-- 現在の画面と参考画面を並べて比較できます。GitHubの素材を開くには、対象を閲覧できるアカウントとGitHub CLIが必要です。
-- 指示文と番号付き画像をZIPで保存できます。保存やコピーでAIへの送信は始まりません。
+- スクリーンショットに番号を付け、箇所ごとに指示を書けます。
+- 現在の画面と参考画面を並べて比較できます。GitHubからファイルを閲覧しても変更先は変わりません。
+- 指示文と番号付き画像をZIPで保存できます。保存してもAIには自動送信されません。
 
-[Windows x64プレビューをダウンロード](https://github.com/tyamashita1211/GitRaccord-Releases/releases/tag/windows-preview-20261213)（日本語版・英語版）。ZIPを展開してEXEを起動します。EXEは未署名です。組織のPCでは管理者の指示に従い、警告や実行制限の回避はしないでください。
+[日本語版 Windows x64プレビュー（2026-12-14）](https://github.com/tyamashita1211/GitRaccord-Releases/releases/tag/windows-preview-20261214)  
+[英語版 Windows x64プレビュー（2026-12-13）](https://github.com/tyamashita1211/GitRaccord-Releases/releases/tag/windows-preview-20261213)
+
+ZIPを展開してEXEを起動してください。EXEは未署名です。GitHubを利用するには、GitHub CLIと対象への閲覧権限を持つアカウントが必要です。会社PCでは組織の指示に従ってください。
 
 ## English
 
-GitRaccord is a Windows tool for showing an AI assistant what to change on a screen and what to leave alone.
+GitRaccord is a Windows tool for showing an AI assistant what to change on a screen and what to leave alone. Mark up screenshots, compare views, and save the instructions and images as a ZIP. Saving does not send anything to an AI assistant.
 
-- Add numbered markers to a screenshot or image and write instructions for individual spots.
-- Compare the current screen with a reference side by side. To open material from GitHub, you need GitHub CLI and an account with repository access.
-- Save the instructions and marked images together in a ZIP. Saving or copying does not send anything to an AI assistant.
+- [Download the English Windows x64 preview (December 13)](https://github.com/tyamashita1211/GitRaccord-Releases/releases/tag/windows-preview-20261213)
+- [Download the Japanese Windows x64 preview (December 14)](https://github.com/tyamashita1211/GitRaccord-Releases/releases/tag/windows-preview-20261214)
 
-[Download the Windows x64 preview](https://github.com/tyamashita1211/GitRaccord-Releases/releases/tag/windows-preview-20261213) (Japanese and English). Extract the ZIP and run the EXE. The executables are unsigned. On a managed PC, follow your organization's instructions and do not bypass warnings or execution restrictions.
+Extract the ZIP and run the executable. The previews are unsigned. GitHub access requires GitHub CLI and an account with repository access. Follow your organization's rules on managed devices.
